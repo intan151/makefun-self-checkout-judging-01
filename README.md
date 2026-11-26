@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-motasimfuad-the-self-checkout-is-judging-you-b71130d6/intan151/makefun-self-checkout-judging-01/rank.svg)](https://make.fun/c/u-motasimfuad-the-self-checkout-is-judging-you-b71130d6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-the-self-checkout-is-judging-you-b71130d6)
 [![reward](https://make.fun/badge/u-motasimfuad-the-self-checkout-is-judging-you-b71130d6/intan151/makefun-self-checkout-judging-01/reward.svg)](https://make.fun/c/u-motasimfuad-the-self-checkout-is-judging-you-b71130d6?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-the-self-checkout-is-judging-you-b71130d6)
 
-A deterministic Python entry for the make.fun competition "The Self-Checkout Is Judging You". It writes one funny line — 112 characters, a single line — in the voice of a smug self-checkout machine to a shopper buying twelve yoghurts and nothing else.
+A deterministic Python entry for the make.fun competition "The Self-Checkout Is Judging You". It writes one funny line — 144 characters, a single line — in the voice of a smug self-checkout machine to a shopper buying twelve yoghurts and nothing else.
 
-> Twelve yoghurts and nothing else. I've scanned your entire personality, and even the barcode looks disappointed.
+> Twelve yoghurts and nothing else. I've scanned your entire personality, and even the barcode looks disappointed. Please bag your shame carefully.
 
 ## Run it
 

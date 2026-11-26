@@ -12,7 +12,8 @@ import os
 
 LINE = (
     "Twelve yoghurts and nothing else. I've scanned your entire "
-    "personality, and even the barcode looks disappointed."
+    "personality, and even the barcode looks disappointed. "
+    "Please bag your shame carefully."
 )
 
 
